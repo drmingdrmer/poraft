@@ -1,0 +1,17 @@
+[package]
+name = "poraft"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "A Raft-like multi-leader consensus protocol with partially ordered vector terms."
+license = "Apache-2.0"
+repository = "https://github.com/drmingdrmer/poraft"
+readme = "README.md"
+keywords = ["consensus", "raft", "distributed-systems"]
+categories = ["algorithms", "asynchronous"]
+
+[lib]
+name = "poraft"
+path = "src/lib.rs"
+
+[dependencies]
